@@ -1,6 +1,6 @@
 1. Fork the repo
 2. Clone my fork locally
-	git clone https://github.com/chukShirley/repo.git
+	git clone https://github.com/myGitHubUserName/repo.git
 3. Optional: Add the original repo as the remote repo
 	This is for rebasing in case changes are made to the base repo while you’re working
 	git remote add base https://github.com/baseAccount/baseRepo.git
