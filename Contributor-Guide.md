@@ -12,8 +12,8 @@
 ```
 	git checkout -b [branch name]
 ```  
-* Install Composer dependencies  
-```  
+* Install Composer dependencies
+```
         composer install
 ```  
 * Commit changes locally
