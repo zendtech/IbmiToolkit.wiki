@@ -14,7 +14,7 @@
 ```  
 * Install Composer dependencies
 ```
-        composer install
+	composer install
 ```  
 * Commit changes locally
 ```
