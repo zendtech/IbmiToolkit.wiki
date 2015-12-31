@@ -1,3 +1,4 @@
+# Git actions
 * Fork the repo
 * Clone your fork locally
 ```
@@ -11,10 +12,6 @@
 * Create a local feature branch that's descriptive of the issue you're working on
 ```
 	git checkout -b [branch name]
-```  
-* Install Composer dependencies
-```
-	composer install
 ```  
 * Commit changes locally
 ```
@@ -33,3 +30,17 @@
 	git branch -D [branch name]
 	git push origin --delete [branch name]
 ```
+
+# Tips for code contributions  
+
+* Install Composer dependencies
+```
+	composer install
+```  
+
+* Make changes to code (add classes, edit config files, etc.)
+* Run unit tests  
+```
+        vendor/bin/phpunit
+```  
+* If all tests pass then commit changes
