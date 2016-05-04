@@ -1,5 +1,6 @@
 # Git actions
-* Fork the repo
+* Fork the repo  
+![screenshot1](screenshots/1.png)  
 * Clone your fork locally
 ```
 	$ git clone https://github.com/yourGitHubUserName/repo.git
@@ -22,7 +23,9 @@
 ```
 	$ git push origin [branch name]
 ```  
-* Create a pull request on the original repository that compares the original repo's master branch with your local feature branch in your forked repo.
+* Create a pull request on the original repository that compares the original repo's master branch with your local feature branch in your forked repo.  
+![screenshot2](screenshots/2.png)  
+![screenshot3](screenshots/3.png)  
 * Wait for pull request to be merged or feedback
 * Commit and push changes to the same branch on the same fork in order to accommodate feedback
 * Optional: Once pull request has been merged delete your local and remote branches
