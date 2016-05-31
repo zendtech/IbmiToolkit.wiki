@@ -1,8 +1,8 @@
-Installation
+# Installation
 
 The methods outlined below are intended for Development environments, and possibly Testing and/or Staging environments. However, it is recommended to deploy a prepared package to a Production environment rather than use Composer.
 
-Standalone Method
+## Standalone Method
 
 Download a IBMiToolkit (tar.gz or zip) stable release. Save downloaded file to desired location. (Ex.- /var/www/html or /usr/local/zend/var/apps/http/{sitename}/80/docroot/0/)
 
@@ -20,7 +20,7 @@ Include the Composer generated autoloader into PHP application.
 require 'vendor/autoload.php';
 IBMiToolkit may now be used via namespaces, and as outlined at http://files.zend.com/help/Zend-Server-6-IBMi/zend-server.htm#php_toolkit_xml_service_functions.htm
 
-Integrated Method
+## Integrated Method
 
 If an app already uses Composer simply update the composer.json as specified at https://packagist.org/packages/zendtech/ibmitoolkit
 
