@@ -8,17 +8,26 @@ Download a IBMiToolkit (tar.gz or zip) stable release. Save downloaded file to d
 
 Unzip the content to desired location via terminal. (Example path used below will vary.)
 
+```bash
 $ cd /var/www/html/myproject/
 $ tar -xzvf 1.6.0.tar.gz
+```
+
 Install Composer (add composer.phar) to project location, along side the file composer.json, as outlined at https://getcomposer.org/download
 
 Run Composer install via terminal to gain classmap autoloading.
 
+```bash
 $ php composer.phar install
+```
+
 Include the Composer generated autoloader into PHP application.
 
+```php
 require 'vendor/autoload.php';
-IBMiToolkit may now be used via namespaces, and as outlined at http://files.zend.com/help/Zend-Server-6-IBMi/zend-server.htm#php_toolkit_xml_service_functions.htm
+```
+
+IBM i Toolkit may now be used via namespaces, and as outlined at http://files.zend.com/help/Zend-Server-6-IBMi/zend-server.htm#php_toolkit_xml_service_functions.htm
 
 ## Integrated Method
 
@@ -28,8 +37,14 @@ If Composer is not used in a project add it as with 3 above. More info can be fo
 
 Run Composer update if a project already has a composer.lock generated, or install if things are fresh.
 
+```bash
 $ php composer.phar update
+```
+
 or
 
+```bash
 $ php composer.phar install
-IBMiToolkit may now be used via namespaces, and as outlined at http://files.zend.com/help/Zend-Server-6-IBMi/zend-server.htm#php_toolkit_xml_service_functions.htm
+```
+
+The IBM i Toolkit may now be used via namespaces, and as outlined at http://files.zend.com/help/Zend-Server-6-IBMi/zend-server.htm#php_toolkit_xml_service_functions.htm
