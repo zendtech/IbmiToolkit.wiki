@@ -2,26 +2,26 @@
 * Fork the repo  
 ![screenshot1](screenshots/1.png)  
 * Clone your fork locally
-```
-	$ git clone https://github.com/yourGitHubUserName/repo.git
+```bash
+$ git clone https://github.com/yourGitHubUserName/repo.git
 ```
 * Optional: Add the original repo as the remote repo
 	This is for rebasing in case changes are made to the base repo while you’re working
-```
-	$ git remote add base https://github.com/zendtech/IbmiToolkit.git
+```bash
+$ git remote add base https://github.com/zendtech/IbmiToolkit.git
 ```  
 * Create a local feature branch that's descriptive of the issue you're working on
-```
-	$ git checkout -b [branch name]
+```bash
+$ git checkout -b [branch name]
 ```  
 * Commit changes locally
-```
-	$ git add [selection]
-	$ git commit -m ‘[commit message]’
+```bash
+$ git add [selection]
+$ git commit -m ‘[commit message]’
 ```  
 * Push changes to feature branch in forked repository
-```
-	$ git push origin [branch name]
+```bash
+$ git push origin [branch name]
 ```  
 * Create a pull request on the original repository that compares the original repo's master branch with your local feature branch in your forked repo.  
 ![screenshot2](screenshots/2.png)  
@@ -29,9 +29,9 @@
 * Wait for pull request to be merged or feedback
 * Commit and push changes to the same branch on the same fork in order to accommodate feedback
 * Optional: Once pull request has been merged delete your local and remote branches
-```
-	$ git branch -D [branch name]
-	$ git push origin --delete [branch name]
+```bash
+$ git branch -D [branch name]
+$ git push origin --delete [branch name]
 ```
 
 # Tips for code contributions  
