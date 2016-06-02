@@ -37,18 +37,18 @@ $ git push origin --delete [branch name]
 # Tips for code contributions  
 
 * Before making any changes, install Composer dependencies
-```
-	$ composer install
+```bash
+$ composer install
 ```  
 
 * Make changes to code (add classes, edit config files, etc.)
 * If you add a new class, make sure to add it to the classmap autoloader in /ToolkitApi/autoload.php
 * Then use Composer to generate a new classmap by running the following command:
-```
-        $ composer dump-autoload
+```bash
+$ composer dump-autoload
 ```  
 * Run unit tests  
-```
-        $ vendor/bin/phpunit
+```bash
+$ vendor/bin/phpunit
 ```  
 * If all tests pass then commit changes
